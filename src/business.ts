@@ -1,6 +1,6 @@
 /**
  * Every business fact on the website comes from this file.
- * Evidence for each one is in docs/01-research-report.md.
+ * Evidence for each one is in research/01-research-report.md.
  *
  * null or [] means "not confirmed yet". The preview build marks those gaps;
  * the live build leaves them out.
@@ -41,7 +41,7 @@ export const business: Business = {
   ownerApproved: false,
   // The final address with https:// and no trailing slash.
   siteUrl: null,
-  // HTTPS address of the form service (see docs/04-deployment.md).
+  // HTTPS address of the form service (see research/04-deployment.md).
   formEndpoint: null,
 
   name: 'K&K Handyman Services',
