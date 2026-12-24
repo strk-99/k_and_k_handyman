@@ -1,0 +1,26 @@
+{
+  "name": "kk-handyman-site",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --configLoader bundle --mode preview",
+    "check": "tsc --noEmit",
+    "build": "npm run check && vite build --configLoader bundle --mode preview",
+    "build:live": "npm run check && vite build --configLoader bundle --mode live",
+    "preview": "vite preview --configLoader bundle --mode preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

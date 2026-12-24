@@ -69,13 +69,13 @@ No review text could be read, because Google's signed-out view hides it.
 
 Google's [Places API policies](https://developers.google.com/maps/documentation/places/web-service/policies) (read through search extracts) require author attribution and prohibit copying and saving reviews. If reviews are wanted on the page later, use the Places API or an authorised embed.
 
-**Likely customers** (inference, not evidence): homeowners, landlords and people preparing a home for sale in west Knoxville who have small jobs. They probably want to know four things: does he do this, does he come here, what will it cost, and can I reach a person?
+**Likely customers** (inference, not evidence): homeowners, landlords and people preparing a home for sale in west Knoxville who have small jobs. They probably want to know four things: do they do this, do they come here, what will it cost, and can I reach a person?
 
 ## 5. Current online presence
 
 | Channel | Result |
 |---|---|
-| Google Business Profile | Found: [open profile](https://www.google.com/maps?cid=16784527208459694126) |
+| Google Business Profile | Found: [open profile](https://www.google.com/maps?cid=16784625879072436270) |
 | Website | None found |
 | Facebook, Instagram | None found through search. Facebook needs a login to search, so a page could still exist. |
 | Yelp, BBB, Thumbtack, Angi, Nextdoor | No matching listing found |
@@ -140,6 +140,6 @@ See [`03-owner-confirmation.md`](03-owner-confirmation.md).
 
 ## Sources
 
-- **[G]** [Google Business Profile](https://www.google.com/maps?cid=16784527208459694126), viewed 24 December 2026
+- **[G]** [Google Business Profile](https://www.google.com/maps?cid=16784625879072436270), viewed 24 December 2026
 - **[S]** [Service Atlas listing](https://serviceatlas.org/tennessee/knoxville/handyman/k-k-handyman-services), viewed 24 December 2026. Compiled from public data, unclaimed.
 - Merrisk, [Knoxville handymen](https://merrisk.com/trusted/handymen/knoxville-tn), search extract only
